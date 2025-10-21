@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anna Bessonna — Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+      color: #222;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      transition: background 1s ease-in-out;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #2a2a72;
+      margin-bottom: 0.5rem;
+      animation: fadeInDown 1.2s ease forwards;
+    }
+
+    p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      line-height: 1.5;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    a.button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background-color: #2a2a72;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    a.button:hover {
+      background-color: #4343a3;
+      transform: scale(1.05);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.9rem;
+      color: #444;
+      animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello! I'm Anna Bessonna 👋</h1>
+  <p>
+    Welcome to my simple PaaS project website — created as part of a DevOps & Cloud assignment.<br>
+    This page is hosted on <strong>Netlify</strong> to demonstrate deployment on a PaaS platform.
+  </p>
+  <a href="https://www.netlify.com/" class="button" target="_blank">Visit Netlify</a>
+
+  <footer>
+    © 2025 — Created by Anna Bessonna 🌿 | Deployed on PaaS
+  </footer>
+</body>
+</html>
